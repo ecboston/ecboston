@@ -1,21 +1,39 @@
 # Ron Merryman
 
-### Technology Executive · Engineer · Data Scientist · Builder
+**Technology Executive · Engineer · Data Scientist · Former CIO**
 
-**Bridging enterprise technology strategy and hands-on engineering.**
+[ronmerryman.com](https://ronmerryman.com) · [LinkedIn](https://www.linkedin.com/in/ronmerryman/) · [Experience](https://ronmerryman.com/experience) · [Leadership](https://ronmerryman.com/leadership) · [Systems & AI](https://ronmerryman.com/systems)
 
-I'm a technology executive with a background in data science, enterprise systems, software engineering, and business transformation. Professionally, I lead enterprise technology initiatives. Independently, I design and build digital products while exploring the next generation of intelligent systems.
+I lead Enterprise Business Technology at LINGA, a PNC company. I still write code. I’m happiest when I can do both.
 
-My interests sit at the intersection of technology, business strategy, artificial intelligence, and human performance.
+I like to start with the outcome and work backwards. At YouFit, the goal was simple. A club manager and the CEO should see the same numbers. Getting there meant building a BI team, a cloud data warehouse and a shared set of definitions that people across the company could use to build their own reports.
 
-## Professional Focus
+## Selected experience
 
-- Enterprise technology leadership and digital transformation
-- Software architecture, enterprise systems, and API integration
-- Full-stack application development
-- Data science, data engineering, and business intelligence
-- Artificial intelligence, agentic workflows, and intelligent automation
-- Product strategy, engineering delivery, and technology governance
+**[LINGA](https://ronmerryman.com/linga) · November 2023 – present**
+
+I joined as Head of Enterprise Data Services to improve how our CRM and ERP worked together. That assignment grew into a department spanning software engineering, data and integrations. I became VP, Enterprise Business Technology on February 16, 2026.
+
+**[GymRevenue](https://ronmerryman.com/gymrevenue) · April 2022 – October 2023**
+
+I consulted as fractional CIO from April through July 2022. I became full-time Chief Information Officer on August 1, overlapping with my final month at YouFit. I led product planning, architecture and engineering for the platform I’d wanted as a fitness operator.
+
+**[YouFit](https://ronmerryman.com/youfit) · July 2015 – August 2022**
+
+- VP, IT, Business Intelligence & Analytics · January 2019 – August 2022
+- Executive Director, Business Intelligence & Analytics · January 2016 – December 2018
+- Executive Director, Fitness Education · July 2015 – December 2015
+
+## What I’m building
+
+- **[ronmerryman.com](https://ronmerryman.com)** is live. It’s where I write about leading teams, engineering systems and working with AI.
+- **[Lilja Candle Co.](https://liljacandle.com)** has a live React and TypeScript storefront. I’m exploring how to connect orders with production, labels and inventory.
+- **FrontOfficeFantasy** is in design. I’m exploring how a prospective owner can assess a franchise over several seasons before taking it on.
+- **[AI Lab](https://ronmerryman.com/architect)** is where I test whether one assistant can retrieve a decision made with another, explain the reasoning and find out what changed. [An Echo of Me](https://ronmerryman.com/echo) explores why that work matters to me.
+
+## How I work
+
+I hire people who will challenge my assumptions. When two reports disagree, I like to follow a single transaction all the way to the dashboard. Before automating a task, I ask whether we still need it.
 
 ## Technology & Engineering
 
@@ -24,42 +42,12 @@ My interests sit at the intersection of technology, business strategy, artificia
 | Languages | Python, SQL, JavaScript, TypeScript |
 | Frontend | React, Next.js, Vite, HTML, CSS |
 | Backend & Integration | REST APIs, PHP, enterprise systems integration |
-| Data & Analytics | Data modeling, Power BI, Tableau, Zoho Analytics |
+| Data & Analytics | SQL Server, Snowflake, Domo, data modeling, Power BI, Tableau, Zoho Analytics |
 | Cloud & Development | AWS, Netlify, Git, GitHub, Visual Studio Code |
 | AI Platforms & Tools | ChatGPT, OpenAI Codex, Anthropic Claude, Microsoft Copilot, Google Gemini |
 | AI Engineering | AI agents, prompt engineering, context engineering, knowledge systems, AI-assisted development |
 | Engineering Practices | CI/CD, automated testing, Agile, API-first design |
 
-## AI & Intelligent Systems
+## Beyond technology
 
-I actively explore and apply artificial intelligence across enterprise technology, software engineering, product development, and personal productivity.
-
-My areas of focus include:
-
-- AI-native and AI-assisted software development
-- Multi-model workflows across OpenAI, Anthropic, Microsoft, and Google ecosystems
-- Agentic architectures and intelligent automation
-- Context engineering and persistent knowledge systems
-- Personal and organizational second-brain architectures
-- Human-AI collaboration and engineering productivity
-- Enterprise AI adoption, governance, and transformation
-
-I view AI not simply as a productivity tool, but as a foundational capability in the next generation of software, business operations, and organizational intelligence.
-
-## Selected Projects
-
-| Project | Description | Stage |
-| --- | --- | --- |
-| **ronmerryman.com** | Personal digital platform exploring technology, AI, leadership, and life beyond the keyboard. | In development |
-| **Lilja Candle Co.** | Digital commerce experience for an independent candle business, built with React and TypeScript. | MVP development |
-| **Front Office Fantasy** | Product initiative to reimagine fantasy football through advanced analytics, intelligent automation, and modern application architecture. | Early-stage planning |
-
-## Beyond Technology
-
-I'm a lifelong learner with interests in fitness, mountain biking, music, entrepreneurship, and fantasy football. I enjoy exploring how discipline, curiosity, and continuous improvement translate across both technology and life.
-
----
-
-**Think strategically. Build deliberately. Improve continuously.**
-
-Personal website: [ronmerryman.com](https://ronmerryman.com) (in development)
+Away from the keyboard, I’m usually lifting, riding my bike, playing guitar or piano, or thinking about my next fantasy football trade.
